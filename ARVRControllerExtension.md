@@ -1,6 +1,8 @@
 # ARVRControllerExtension
 Inherited by: [RayTeleport](https://github.com/boku-ilen/godot-vr-toolkit/wiki/RayTeleport), [ObjectInteraction](https://github.com/boku-ilen/godot-vr-toolkit/wiki/ObjectInteraction), GuiInteraction
 
+This Node must always be a child of an ARVRController.
+
 For implementing tools that are bound to the controller i built a custom node called ``ARVRControllerExtension`` it is
 in the actual node-system of godot and does not need to be instanced in order to work with it. I made this to ease the implementation of tools on the controller. A guide on how to create
 and install plugins can be found here:
