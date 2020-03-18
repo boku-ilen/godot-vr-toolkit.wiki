@@ -9,13 +9,13 @@ Welcome to the vr-toolkit Wiki, these pages will try to clarify the nodes and ea
 
 ### [ObjectInteraction](https://github.com/boku-ilen/godot-vr-toolkit/wiki/ObjectInteraction)
 
-### GuiInteraction
+### [GuiInteraction](https://github.com/boku-ilen/godot-vr-toolkit/wiki/GuiInteraction)
 
 ## Viewport to Mesh
 
-### ViewportToMesh
+### [ViewportToMesh](https://github.com/boku-ilen/godot-vr-toolkit/wiki/ViewportToMesh)
 ### PlayerVR Menu
 
 ## Interactable Objects
 
-### InteractableObject
+### [InteractableObject](https://github.com/boku-ilen/godot-vr-toolkit/wiki/InteractableObject)
