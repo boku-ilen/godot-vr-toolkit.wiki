@@ -1,7 +1,7 @@
 # GuiInteraction
 Inherits: [ARVRControllerExtension](https://github.com/boku-ilen/godot-vr-toolkit/wiki/ARVRControllerExtension)
 
-Inspired by  https://github.com/godotengine/godot-demo-projects/tree/3.1-342f27e/viewport/gui_in_3d this node gives a controller the ability to interact with objects of the type VRGui. This is managed via the group-system in godot -> an ``ViewportToMesh`` has to be in the group ``VRGui``. This is not so straight forward however. You will definetly have to check out [``ViewportToMesh``](https://github.com/boku-ilen/godot-vr-toolkit/wiki/ViewportToMesh), as this is where the sent out ``RayCast`` will be transformed into viewport logic. I will try to give a good overview on both pages, however.
+Inspired by  https://github.com/godotengine/godot-demo-projects/tree/3.1-342f27e/viewport/gui_in_3d this node gives a controller the ability to interact with objects of the type VRGui. This is managed via the group-system in godot -> an ``ViewportToMesh`` has to be in the collision layer ``VRGui``. This is not so straight forward however. You will definetly have to check out [``ViewportToMesh``](https://github.com/boku-ilen/godot-vr-toolkit/wiki/ViewportToMesh), as this is where the sent out ``RayCast`` will be transformed into viewport logic. I will try to give a good overview on both pages, however.
 
 Firstly a ``RayCast`` is set to the forward of the controller. However visualization and logic will only happen if the node gets enabled via the ``enabled`` variable. Events will also only happen if the ray will collide with an area in the collision layer of ``VRGui``. 
 
